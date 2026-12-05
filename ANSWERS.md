@@ -1,7 +1,7 @@
 # Midterm 2: answers
 
 GitHub username: lunarakim
-Session code: COMMET-33
+Session code: COMET-33
 Fingerprint: 25e912b7
 
 
